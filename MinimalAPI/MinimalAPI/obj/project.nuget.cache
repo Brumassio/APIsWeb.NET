@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "q4pw7Ot6HcE=",
+  "success": true,
+  "projectFilePath": "D:\\Estudos\\APIsWeb.NET\\MinimalAPI\\MinimalAPI\\MinimalAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Usuario\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
+    "C:\\Users\\Usuario\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512"
+  ],
+  "logs": []
+}
