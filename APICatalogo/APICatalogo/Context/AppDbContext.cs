@@ -9,7 +9,7 @@ namespace APICatalogo.Context
         {
         }
 
-        public DbSet<Product>? Produtos { get; set; }
-        public DbSet<Category>? Categorias { get; set; }
+        public DbSet<Product>? Products { get; set; }
+        public DbSet<Category>? Categorys { get; set; }
     }
 }
