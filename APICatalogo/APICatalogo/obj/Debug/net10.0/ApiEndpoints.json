@@ -21,6 +21,22 @@
   },
   {
     "ContainingType": "APICatalogo.Controllers.CategorysController",
+    "Method": "Post",
+    "RelativePath": "Categorys",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "category",
+        "Type": "APICatalogo.Models.Category",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "APICatalogo.Controllers.CategorysController",
     "Method": "Get",
     "RelativePath": "Categorys/{id}",
     "HttpMethod": "GET",
@@ -43,29 +59,7 @@
         ],
         "StatusCode": 200
       }
-    ],
-    "EndpointName": "GetCategory"
-  },
-  {
-    "ContainingType": "APICatalogo.Controllers.CategorysController",
-    "Method": "Post",
-    "RelativePath": "Categorys/{id}",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "category",
-        "Type": "APICatalogo.Models.Category",
-        "IsRequired": true
-      },
-      {
-        "Name": "id",
-        "Type": "",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
+    ]
   },
   {
     "ContainingType": "APICatalogo.Controllers.CategorysController",

@@ -20,17 +20,17 @@ namespace APICatalogo.Controllers
         [HttpGet("products")]
         public ActionResult<IEnumerable<Category>> GetCategorysProducts()
         {
-            return _context.Categorys.Include(c => c.Products).ToList();
+            return _context.Categorys.Include(c => c.Products).AsNoTracking().ToList();
         }  
 
         [HttpGet]
         public ActionResult<IEnumerable<Category>> Get()
         {
-            return _context.Categorys.ToList();
+            return _context.Categorys.AsNoTracking().ToList();
         }
 
 
-        [HttpGet("{id:int}", Name = "GetCategory")]
+        [HttpGet("{id:int}")]
         public ActionResult<Category> Get(int id)
         {
             var category = _context.Categorys.FirstOrDefault(c => c.CategoryId == id);
@@ -41,7 +41,7 @@ namespace APICatalogo.Controllers
             return Ok(category);
         }
 
-        [HttpPost ("{id:int}")]
+        [HttpPost]
         public ActionResult Post(Category category)
         {
             if (category is null)
